@@ -1,0 +1,28 @@
+{
+  "pack_name": "remi-agensi-skills-pack",
+  "version": "1.0.0",
+  "mode": "local-first-core",
+  "skills": [
+    {
+      "id": "remi-rag-local-first",
+      "path": "skills/rag-local-first/SKILL.md",
+      "optional_agensi_tools": []
+    },
+    {
+      "id": "remi-sbom-enricher",
+      "path": "skills/sbom-enricher/SKILL.md",
+      "optional_agensi_tools": ["web_search_or_advisory_lookup"]
+    },
+    {
+      "id": "remi-runtime-hygiene",
+      "path": "skills/runtime-hygiene/SKILL.md",
+      "optional_agensi_tools": []
+    }
+  ],
+  "security_checks": {
+    "no_secrets": true,
+    "no_host_paths": true,
+    "explicit_tool_quotes": true,
+    "no_destructive_defaults": true
+  }
+}
